@@ -1,0 +1,22 @@
+# Student Checklist — Homework 10
+
+- [x] Java project compiles with javac
+- [x] At least 2 heroes are created
+- [x] QuestLog contains at least 5 quests
+- [x] Quest priorities are mixed
+- [x] QuestLog does not expose a public getQuests method
+- [x] OrderedQuestIterator works
+- [x] ReverseQuestIterator works
+- [x] PriorityQuestIterator works
+- [x] RewardSortedQuestIterator works
+- [x] GuildHall routes messages by topic
+- [x] Captain is registered
+- [x] Quartermaster is registered
+- [x] Scout is registered
+- [x] Healer is registered
+- [x] Loremaster is registered
+- [x] Colleagues use mediator dispatch
+- [x] CouncilEngine returns meaningful counters
+- [x] Final CouncilRunResult prints
+- [x] UML diagrams are included
+- [x] out and class files are excluded
